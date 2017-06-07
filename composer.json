@@ -1,0 +1,19 @@
+{
+  "name": "axioma/messdetector",
+  "description": "Axioma Standard's Library. PHPMD rule sets for auto checking coding standards",
+  "homepage": "http://lab.axioma.lv/code-analysis/messdetector",
+  "version": "0.0.1",
+  "license": "proprietary",
+  "support" : {
+    "source": "http://lab.axioma.lv/code-analysis/messdetector",
+    "issues": "http://lab.axioma.lv/code-analysis/messdetector/issues"
+  },
+  "autoload": {
+    "psr-4": {
+      "AxiomaDocs\\": "vendor/axioma/messdetector/Axioma"
+    }
+  },
+  "require-dev": {
+    "phpmd/phpmd" : "@stable"
+  }
+}
