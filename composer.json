@@ -3,7 +3,13 @@
   "description": "Axioma Standard's Library. PHPMD rule sets for auto checking coding standards",
   "homepage": "http://lab.axioma.lv/code-analysis/messdetector",
   "version": "0.0.1",
-  "license": "proprietary",
+  "license": "Proprietary",
+  "authors": [
+    {
+      "name": "AXIOMA",
+      "homepage": "https://www.axiomadev.com"
+    }
+  ],
   "support" : {
     "source": "http://lab.axioma.lv/code-analysis/messdetector",
     "issues": "http://lab.axioma.lv/code-analysis/messdetector/issues"

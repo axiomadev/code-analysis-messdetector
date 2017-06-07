@@ -1,10 +1,10 @@
 Package with PHP MessDetector Rulesets for Axioma Development Process
----------------------------------------------------------------------
+=====================================================================
 
-Developed by Axioma Teams
+Developed by Axioma
 
 Installation
-============
+------------
 
 Put into `composer.json` file
 ```json
