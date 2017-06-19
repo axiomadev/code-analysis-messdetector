@@ -19,7 +19,7 @@
       "AxiomaDocs\\": "vendor/axioma/messdetector/Axioma"
     }
   },
-  "require-dev": {
+  "require": {
     "phpmd/phpmd" : "@stable"
   }
 }
