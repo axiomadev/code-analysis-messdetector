@@ -14,3 +14,7 @@ Put into `composer.json` file
 	}
 }
 ```
+
+Documentation
+-------------
+- http://lab.axioma.lv/library/axioma-docs/blob/master/code/autochecking.md
