@@ -14,3 +14,8 @@ Put into `composer.json` file
 	}
 }
 ```
+
+Documentation
+-------------
+- [Axioma's Autochecking Tool Documentation](http://lab.axioma.lv/library/axioma-docs/blob/master/code/autochecking.md)
+- [Axioma's PHP Standard](http://lab.axioma.lv/library/axioma-docs/blob/master/code/standards-php.md)
