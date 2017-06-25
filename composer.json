@@ -16,7 +16,7 @@
   },
   "autoload": {
     "psr-4": {
-      "AxiomaDocs\\": "vendor/axioma/messdetector/Axioma"
+      "AxiomaMD//": "Axioma"
     }
   },
   "require": {

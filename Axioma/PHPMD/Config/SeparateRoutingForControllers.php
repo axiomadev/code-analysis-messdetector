@@ -1,6 +1,6 @@
 <?php
 
-namespace AxiomaDocs\PHPMD\Config;
+namespace AxiomaMD\PHPMD\Config;
 
 use PHPMD\AbstractNode;
 use PHPMD\AbstractRule;
@@ -19,8 +19,6 @@ class SeparateRoutingForControllers extends AbstractRule implements ClassAware
     public function apply(AbstractNode $node)
     {
         if (substr($node->getImage(), -10, 10) === 'Controller') {
-
-            echo PHP_EOL . $node->getFullQualifiedName() . PHP_EOL;
             try {
                 $pathToSource = $this->getStringProperty('pathToSource');
             } catch (\Exception $e) {

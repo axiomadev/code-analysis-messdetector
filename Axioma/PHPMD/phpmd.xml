@@ -16,28 +16,27 @@
 
     <!-- Include proprietary rule for search usage super globals variables -->
     <rule ref="rulesets/controversial.xml/Superglobals"/>
+<!--
+В стандарте утвердили использовать блоки try/catch везде, где только нужно.
+При этом забыли, что в реальных проектах это правило не выполнимо, так как используютс фреймворки, которые
+забирают на себя обработку ошибок.
+В стандарте правило осталось, здесь комментируем его.
 
     <rule name="ExceptionsThrowingUsageRule"
           message="Encourage the exception throwing in classes whenever possible."
-          class="AxiomaDocs\PHPMD\CleanCode\ExceptionsThrowingUsage">
+          class="AxiomaMD\PHPMD\CleanCode\ExceptionsThrowingUsage">
         <priority>1</priority>
     </rule>
-
+-->
     <rule name="GlobalVariablesUsageRule"
           message="Do not use global variables. Found global variable in class `{0}`"
-          class="AxiomaDocs\PHPMD\CleanCode\GlobalVariablesUsage">
-        <priority>1</priority>
-    </rule>
-
-    <rule name="GlobalVariablesUsageRule"
-          message="Do not use global variables. Found global variable in class `{0}`"
-          class="AxiomaDocs\PHPMD\CleanCode\GlobalVariablesUsage">
+          class="AxiomaMD\PHPMD\CleanCode\GlobalVariablesUsage">
         <priority>1</priority>
     </rule>
 
     <rule name="SeparateRoutingForControllers"
           message="Controller `{0}` should have a separate routing file `{1}`."
-          class="AxiomaDocs\PHPMD\Config\SeparateRoutingForControllers">
+          class="AxiomaMD\PHPMD\Config\SeparateRoutingForControllers">
         <description>
             <![CDATA[
 When the class is a concrete implementation and ends with Controller, the method names have to end with Action.
@@ -55,20 +54,6 @@ So you have to outsource your business logic to services or event listeners.
                       description="Additional actions for CRUD Controllers."/>
             -->
         </properties>
-        <example>
-            <![CDATA[
-class FooController
-{
-    public function barAction() // good
-    {
-    }
-
-    public function doSomething() // bad
-    {
-    }
-}
-            ]]>
-        </example>
     </rule>
 
 

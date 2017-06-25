@@ -1,6 +1,6 @@
 <?php
 
-namespace AxiomaDocs\PHPMD\CleanCode;
+namespace AxiomaMD\PHPMD\CleanCode;
 
 use PHPMD\AbstractNode;
 use PHPMD\AbstractRule;

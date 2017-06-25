@@ -1,6 +1,6 @@
 <?php
 
-namespace AxiomaDocs\PHPMD\Naming;
+namespace AxiomaMD\PHPMD\Naming;
 
 use PHPMD\AbstractNode;
 use PHPMD\AbstractRule;
@@ -27,9 +27,6 @@ class ControllerMethodName extends AbstractRule implements MethodAware
         }
 
         $this->initialize();
-
-        print_r($this->allowedMethodNames);
-        print_r($this->crudActions);
 
         if (in_array($node->getImage(), $this->allowedMethodNames) === true) {
             return false;

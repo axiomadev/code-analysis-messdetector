@@ -10,7 +10,7 @@ Put into `composer.json` file
 ```json
 {
 	"require": {
-		"axioma/messdetector": "*"
+		"axioma/messdetector": "dev-master"
 	}
 }
 ```
