@@ -16,7 +16,7 @@
   },
   "autoload": {
     "psr-4": {
-      "AxiomaMD//": "Axioma"
+      "AxiomaMD\\": "Axioma"
     }
   },
   "require": {
