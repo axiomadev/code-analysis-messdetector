@@ -21,6 +21,7 @@
 При этом забыли, что в реальных проектах это правило не выполнимо, так как используютс фреймворки, которые
 забирают на себя обработку ошибок.
 В стандарте правило осталось, здесь комментируем его.
+Ссылка на описание проблемы: http://projects.axioma.lv/issues/31661#note-27, Раздел "Примечания по правилам PHPMD" пункт 2.
 
     <rule name="ExceptionsThrowingUsageRule"
           message="Encourage the exception throwing in classes whenever possible."
@@ -34,6 +35,11 @@
         <priority>1</priority>
     </rule>
 
+    <!--
+      Текущая реализация правила не соответствует требованиям.
+      Необходима более точная детализация правила, в каких случаях оно должно срабатывать, в каких случаях - нет.
+      Сейчас реализовано в точности так, как написано в стандарте.
+      Ссылка на описание проблемы: http://projects.axioma.lv/issues/31661#note-27, Раздел "Примечания по правилам PHPMD" пункт 1.
     <rule name="SeparateRoutingForControllers"
           message="Controller `{0}` should have a separate routing file `{1}`."
           class="AxiomaMD\PHPMD\Config\SeparateRoutingForControllers">
@@ -53,8 +59,9 @@ So you have to outsource your business logic to services or event listeners.
             <property name="allowedCrudActions" value="filterAction,resetAction"
                       description="Additional actions for CRUD Controllers."/>
             -->
+        <!--
         </properties>
     </rule>
-
+    -->
 
 </ruleset>
