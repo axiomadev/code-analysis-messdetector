@@ -24,6 +24,7 @@ Installation
 ```
 
 2. Put into `require-dev` section of `composer.json` file lines for including `codesniffer` package dependency:
+
 ```json
 
 {
@@ -35,6 +36,7 @@ Installation
 ```
 
 3. Or run cli command
+
 ```bash
 
 $ composer require --dev axioma/messdetector:dev-master
